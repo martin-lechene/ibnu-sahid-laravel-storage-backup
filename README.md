@@ -3,6 +3,7 @@
 [![Latest Version on Packagist](https://img.shields.io/packagist/v/ibnu-sahid/laravel-storage-backup.svg?style=flat-square)](https://packagist.org/packages/ibnu-sahid/laravel-storage-backup)
 [![Total Downloads](https://img.shields.io/packagist/dt/ibnu-sahid/laravel-storage-backup.svg?style=flat-square)](https://packagist.org/packages/ibnu-sahid/laravel-storage-backup)
 [![License](https://img.shields.io/packagist/l/ibnu-sahid/laravel-storage-backup.svg?style=flat-square)](https://packagist.org/packages/ibnu-sahid/laravel-storage-backup)
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Fmartin-lechene%2Fibnu-sahid-laravel-storage-backup.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2Fmartin-lechene%2Fibnu-sahid-laravel-storage-backup?ref=badge_shield)
 
 This package allows you to backup folders to different types of storage.
 
@@ -257,3 +258,7 @@ See [CHANGELOG.md](./CHANGELOG.md) for details about recent updates.
 _Developed by [Ibnu Sahid](https://github.com/ibnu-sahid/)_
 
 _Contributors: [martin-lechene](https://github.com/martin-lechene/)_
+
+
+## License
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Fmartin-lechene%2Fibnu-sahid-laravel-storage-backup.svg?type=large)](https://app.fossa.com/projects/git%2Bgithub.com%2Fmartin-lechene%2Fibnu-sahid-laravel-storage-backup?ref=badge_large)
